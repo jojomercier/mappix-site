@@ -4,7 +4,7 @@ $title = strtoupper($page);
 
 include __DIR__ . '/includes/header.php';
 
-$allowed = ['home', 'contact'];
+$allowed = ['home', 'contact', 'about', 'faq', 'legal'];
 
 if (!in_array($page, $allowed)) {
     echo "<h2>404 - Page introuvable</h2>";

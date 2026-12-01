@@ -8,6 +8,8 @@
     <button type="submit">Envoyer</button>
 </form>
 
+<p>Micon vous surveille, ne mentez pas sur votre nom.</p>
+
 <?php
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
     echo "<p>Merci " . htmlspecialchars($_POST["nom"]) . " pour ton message !</p>";
